@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harpoon Abacus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">SKY-WHALE CLOUD DOCKS</p>
+        <h1>Harpoon Abacus</h1>
+        <p class="subtitle">Slide the tethered beads to balance every column.</p>
+      </div>
+      <div class="level-picker">
+        <label for="level">STAGE</label>
+        <select id="level">
+          <option value="1">Level 1 · Calm docks</option>
+          <option value="2">Level 2 · Gusty docks</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hud">
+      <div class="stat"><span>TIME LEFT</span><strong id="timer">--</strong></div>
+      <div class="stat"><span>COLUMNS BALANCED</span><strong id="progress">0 / 3</strong></div>
+      <div class="stat"><span>DOCK CONDITIONS</span><strong id="weather">CALM</strong></div>
+      <button id="restart" class="secondary">Restart</button>
+    </section>
+
+    <section class="game-card">
+      <canvas id="game" width="960" height="540" aria-label="Harpoon Abacus game board"></canvas>
+      <div class="help">
+        <span><b>How to play</b> — Drag a bead along its tether to move it between columns.</span>
+        <span>Each column must equal its target before the ledger locks.</span>
+      </div>
+    </section>
+    <div id="message" class="message" role="status">Balance the three columns to unlock the ledger.</div>
+    <footer>Tip: Level 2 has periodic wind gusts. Secure beads quickly when they drift.</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
